@@ -1,0 +1,8 @@
+node_modules/
+out/
+# media stays local: the song is copyrighted and the photos are personal
+public/song.mp3
+public/photos/
+public/space/
+public/fx/
+public/fonts/

@@ -1,0 +1,22 @@
+{
+  "name": "my-demons-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Music video for Starset - My Demons, built with claude-code-video-toolkit (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render MyDemons out/my-demons.mp4",
+    "render:preview": "remotion render MyDemons out/preview.mp4 --scale=0.5"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/transitions": "4.0.539",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
