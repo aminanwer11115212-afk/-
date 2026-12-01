@@ -1,0 +1,27 @@
+{
+  "name": "minecraft-talk-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertical talking-head video about Minecraft, built with agent-video-toolkit (Remotion + SadTalker + Kokoro TTS)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render MinecraftTalk out/minecraft-talk.mp4",
+    "render:preview": "remotion render MinecraftTalk out/preview.mp4 --scale=0.5",
+    "stills": "node scripts/stills.mjs"
+  },
+  "dependencies": {
+    "@fontsource/pixelify-sans": "5.3.0",
+    "@fontsource/rubik": "5.3.0",
+    "@remotion/cli": "4.0.544",
+    "@remotion/fonts": "4.0.544",
+    "@remotion/media": "4.0.544",
+    "@remotion/transitions": "4.0.544",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "4.0.544"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
