@@ -10,7 +10,7 @@
 |---|---|---|
 | النص | `VOICEOVER-SCRIPT.md` | عشرة أسطر، وكل سطر له مشهد |
 | الصوت الإنجليزي | Kokoro-82M (`am_michael`) على المعالج | أُضيف مخرج مدد الفونيمات إلى نموذج ONNX فصار لكل كلمة توقيت دقيق للترجمة |
-| الوجه المتحدّث | SadTalker 256 (`--still --preprocess full`) على المعالج | الصوت مقسوم إلى نصفين عند فاصل بين سطرين، ويُعالَجان بالتوازي |
+| الوجه المتحدّث | SadTalker 256 (`--still --preprocess full`) على المعالج | الصوت مقسوم إلى أربع قطع عند فواصل بين الأسطر، وكل قطعة تُحفظ فور انتهائها فيكمل التشغيل التالي من حيث توقف |
 | حدّة الوجه | GFPGAN v1.4 بقوة 0.5 على قصاصة الوجه ثم لصقها بـ seamlessClone | يحافظ على الشبه ويزيل ضبابية التكبير |
 | العالم المكعّب | SVG متساوي القياس مرسوم بالكود (`src/components/iso.tsx`) | رسوم أصلية، بلا أي ملفات أو شعارات من اللعبة |
 | الموسيقى والمؤثرات | مُولَّدة بـ numpy (`scripts/python/make_sounds.py`) | لحن 8-bit أصلي، وفرقعة وانفجار وغيرها |
@@ -45,10 +45,7 @@
 # 3) الصورة: قصّ 9:16 حول الوجه إلى work/photo/source_1080x1920.png
 python scripts/python/tts.py <weights> work/audio am_michael 1.0
 cp work/audio/voiceover.json src/data/ && cp work/audio/voiceover.wav public/
-scripts/run_sadtalker.sh <SadTalker> <python3.10> work
-python scripts/python/enhance_paste.py <GFPGANv1.4.pth> work/photo/source_1080x1920.png public/talking.mp4 \
-  "work/st/part1/<run>/temp_source_1080x1920##part1.mp4" "work/st/part1/<run>/source_1080x1920##part1.crop.json" \
-  "work/st/part2/<run>/temp_source_1080x1920##part2.mp4" "work/st/part2/<run>/source_1080x1920##part2.crop.json"
+scripts/render_face.sh <SadTalker> <venv-python3.10> <GFPGANv1.4.pth>   # -> public/talking.mp4
 python scripts/python/make_sounds.py public 59.3
 npm install
 npm run render        # out/minecraft-talk.mp4
