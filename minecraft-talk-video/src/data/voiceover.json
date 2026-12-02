@@ -1,0 +1,872 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "duration": 58.685,
+ "lines": [
+  {
+   "index": 1,
+   "text": "Hey guys! Today I want to talk about my favorite game of all time: Minecraft.",
+   "start": 0.45,
+   "end": 6.071,
+   "words": [
+    {
+     "word": "Hey",
+     "start": 0.513,
+     "end": 0.688
+    },
+    {
+     "word": "guys!",
+     "start": 0.763,
+     "end": 1.588
+    },
+    {
+     "word": "Today",
+     "start": 1.763,
+     "end": 2.088
+    },
+    {
+     "word": "I",
+     "start": 2.138,
+     "end": 2.238
+    },
+    {
+     "word": "want",
+     "start": 2.288,
+     "end": 2.438
+    },
+    {
+     "word": "to",
+     "start": 2.463,
+     "end": 2.513
+    },
+    {
+     "word": "talk",
+     "start": 2.563,
+     "end": 2.813
+    },
+    {
+     "word": "about",
+     "start": 2.838,
+     "end": 3.013
+    },
+    {
+     "word": "my",
+     "start": 3.038,
+     "end": 3.188
+    },
+    {
+     "word": "favorite",
+     "start": 3.288,
+     "end": 3.713
+    },
+    {
+     "word": "game",
+     "start": 3.763,
+     "end": 4.038
+    },
+    {
+     "word": "of",
+     "start": 4.063,
+     "end": 4.138
+    },
+    {
+     "word": "all",
+     "start": 4.213,
+     "end": 4.438
+    },
+    {
+     "word": "time:",
+     "start": 4.513,
+     "end": 5.138
+    },
+    {
+     "word": "Minecraft.",
+     "start": 5.313,
+     "end": 6.338
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "At first, it looks so simple. Just blocks, everywhere.",
+   "start": 6.491,
+   "end": 10.001,
+   "words": [
+    {
+     "word": "At",
+     "start": 6.584,
+     "end": 6.684
+    },
+    {
+     "word": "first,",
+     "start": 6.759,
+     "end": 7.009
+    },
+    {
+     "word": "it",
+     "start": 7.159,
+     "end": 7.209
+    },
+    {
+     "word": "looks",
+     "start": 7.234,
+     "end": 7.409
+    },
+    {
+     "word": "so",
+     "start": 7.459,
+     "end": 7.634
+    },
+    {
+     "word": "simple.",
+     "start": 7.734,
+     "end": 8.359
+    },
+    {
+     "word": "Just",
+     "start": 8.534,
+     "end": 8.809
+    },
+    {
+     "word": "blocks,",
+     "start": 8.884,
+     "end": 9.284
+    },
+    {
+     "word": "everywhere.",
+     "start": 9.459,
+     "end": 10.334
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "But that's exactly the magic. Every single block is a choice.",
+   "start": 10.421,
+   "end": 14.511,
+   "words": [
+    {
+     "word": "But",
+     "start": 10.46,
+     "end": 10.56
+    },
+    {
+     "word": "that's",
+     "start": 10.61,
+     "end": 10.835
+    },
+    {
+     "word": "exactly",
+     "start": 10.885,
+     "end": 11.435
+    },
+    {
+     "word": "the",
+     "start": 11.485,
+     "end": 11.56
+    },
+    {
+     "word": "magic.",
+     "start": 11.635,
+     "end": 12.435
+    },
+    {
+     "word": "Every",
+     "start": 12.61,
+     "end": 12.86
+    },
+    {
+     "word": "single",
+     "start": 12.96,
+     "end": 13.285
+    },
+    {
+     "word": "block",
+     "start": 13.335,
+     "end": 13.66
+    },
+    {
+     "word": "is",
+     "start": 13.71,
+     "end": 13.785
+    },
+    {
+     "word": "a",
+     "start": 13.81,
+     "end": 13.86
+    },
+    {
+     "word": "choice.",
+     "start": 13.935,
+     "end": 14.76
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "You can build a tiny wooden house, or a giant castle floating in the sky.",
+   "start": 14.931,
+   "end": 19.655,
+   "words": [
+    {
+     "word": "You",
+     "start": 14.989,
+     "end": 15.089
+    },
+    {
+     "word": "can",
+     "start": 15.139,
+     "end": 15.289
+    },
+    {
+     "word": "build",
+     "start": 15.339,
+     "end": 15.539
+    },
+    {
+     "word": "a",
+     "start": 15.564,
+     "end": 15.614
+    },
+    {
+     "word": "tiny",
+     "start": 15.689,
+     "end": 16.089
+    },
+    {
+     "word": "wooden",
+     "start": 16.139,
+     "end": 16.364
+    },
+    {
+     "word": "house,",
+     "start": 16.414,
+     "end": 17.089
+    },
+    {
+     "word": "or",
+     "start": 17.264,
+     "end": 17.414
+    },
+    {
+     "word": "a",
+     "start": 17.464,
+     "end": 17.514
+    },
+    {
+     "word": "giant",
+     "start": 17.589,
+     "end": 17.964
+    },
+    {
+     "word": "castle",
+     "start": 18.039,
+     "end": 18.464
+    },
+    {
+     "word": "floating",
+     "start": 18.564,
+     "end": 18.914
+    },
+    {
+     "word": "in",
+     "start": 18.939,
+     "end": 19.089
+    },
+    {
+     "word": "the",
+     "start": 19.164,
+     "end": 19.239
+    },
+    {
+     "word": "sky.",
+     "start": 19.239,
+     "end": 20.014
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "You can dig deep underground, hunting for diamonds, and hoping a creeper doesn't sneak up behind you.",
+   "start": 20.075,
+   "end": 26.575,
+   "words": [
+    {
+     "word": "You",
+     "start": 20.138,
+     "end": 20.238
+    },
+    {
+     "word": "can",
+     "start": 20.288,
+     "end": 20.438
+    },
+    {
+     "word": "dig",
+     "start": 20.513,
+     "end": 20.763
+    },
+    {
+     "word": "deep",
+     "start": 20.863,
+     "end": 21.113
+    },
+    {
+     "word": "underground,",
+     "start": 21.163,
+     "end": 22.138
+    },
+    {
+     "word": "hunting",
+     "start": 22.313,
+     "end": 22.688
+    },
+    {
+     "word": "for",
+     "start": 22.738,
+     "end": 22.838
+    },
+    {
+     "word": "diamonds,",
+     "start": 22.913,
+     "end": 23.863
+    },
+    {
+     "word": "and",
+     "start": 24.013,
+     "end": 24.088
+    },
+    {
+     "word": "hoping",
+     "start": 24.138,
+     "end": 24.488
+    },
+    {
+     "word": "a",
+     "start": 24.538,
+     "end": 24.588
+    },
+    {
+     "word": "creeper",
+     "start": 24.663,
+     "end": 25.013
+    },
+    {
+     "word": "doesn't",
+     "start": 25.063,
+     "end": 25.313
+    },
+    {
+     "word": "sneak",
+     "start": 25.388,
+     "end": 25.663
+    },
+    {
+     "word": "up",
+     "start": 25.688,
+     "end": 25.838
+    },
+    {
+     "word": "behind",
+     "start": 25.888,
+     "end": 26.363
+    },
+    {
+     "word": "you.",
+     "start": 26.413,
+     "end": 26.963
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "And when the sun goes down, everything changes. Now, you have to survive the night.",
+   "start": 26.995,
+   "end": 32.188,
+   "words": [
+    {
+     "word": "And",
+     "start": 27.07,
+     "end": 27.145
+    },
+    {
+     "word": "when",
+     "start": 27.195,
+     "end": 27.32
+    },
+    {
+     "word": "the",
+     "start": 27.345,
+     "end": 27.42
+    },
+    {
+     "word": "sun",
+     "start": 27.495,
+     "end": 27.72
+    },
+    {
+     "word": "goes",
+     "start": 27.77,
+     "end": 28.02
+    },
+    {
+     "word": "down,",
+     "start": 28.095,
+     "end": 28.445
+    },
+    {
+     "word": "everything",
+     "start": 28.585,
+     "end": 29.06
+    },
+    {
+     "word": "changes.",
+     "start": 29.11,
+     "end": 30.11
+    },
+    {
+     "word": "Now,",
+     "start": 30.31,
+     "end": 30.685
+    },
+    {
+     "word": "you",
+     "start": 30.82,
+     "end": 30.895
+    },
+    {
+     "word": "have",
+     "start": 30.945,
+     "end": 31.12
+    },
+    {
+     "word": "to",
+     "start": 31.17,
+     "end": 31.245
+    },
+    {
+     "word": "survive",
+     "start": 31.32,
+     "end": 31.795
+    },
+    {
+     "word": "the",
+     "start": 31.845,
+     "end": 31.895
+    },
+    {
+     "word": "night.",
+     "start": 31.945,
+     "end": 32.62
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "What I love most is that there are no rules. It's your world, and your imagination is the only limit.",
+   "start": 32.608,
+   "end": 39.253,
+   "words": [
+    {
+     "word": "What",
+     "start": 32.651,
+     "end": 32.751
+    },
+    {
+     "word": "I",
+     "start": 32.801,
+     "end": 32.901
+    },
+    {
+     "word": "love",
+     "start": 33.001,
+     "end": 33.276
+    },
+    {
+     "word": "most",
+     "start": 33.351,
+     "end": 33.701
+    },
+    {
+     "word": "is",
+     "start": 33.751,
+     "end": 33.851
+    },
+    {
+     "word": "that",
+     "start": 33.901,
+     "end": 34.076
+    },
+    {
+     "word": "there",
+     "start": 34.126,
+     "end": 34.401
+    },
+    {
+     "word": "are",
+     "start": 34.476,
+     "end": 34.501
+    },
+    {
+     "word": "no",
+     "start": 34.501,
+     "end": 34.676
+    },
+    {
+     "word": "rules.",
+     "start": 34.776,
+     "end": 35.701
+    },
+    {
+     "word": "It's",
+     "start": 35.876,
+     "end": 36.001
+    },
+    {
+     "word": "your",
+     "start": 36.051,
+     "end": 36.176
+    },
+    {
+     "word": "world,",
+     "start": 36.251,
+     "end": 36.876
+    },
+    {
+     "word": "and",
+     "start": 37.051,
+     "end": 37.126
+    },
+    {
+     "word": "your",
+     "start": 37.176,
+     "end": 37.301
+    },
+    {
+     "word": "imagination",
+     "start": 37.351,
+     "end": 38.201
+    },
+    {
+     "word": "is",
+     "start": 38.276,
+     "end": 38.376
+    },
+    {
+     "word": "the",
+     "start": 38.426,
+     "end": 38.526
+    },
+    {
+     "word": "only",
+     "start": 38.601,
+     "end": 38.926
+    },
+    {
+     "word": "limit.",
+     "start": 39.001,
+     "end": 39.676
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "And playing with friends? Even better. We build together, we explore together, and yes, we argue about who blew up the house.",
+   "start": 39.673,
+   "end": 47.686,
+   "words": [
+    {
+     "word": "And",
+     "start": 39.748,
+     "end": 39.823
+    },
+    {
+     "word": "playing",
+     "start": 39.873,
+     "end": 40.173
+    },
+    {
+     "word": "with",
+     "start": 40.223,
+     "end": 40.348
+    },
+    {
+     "word": "friends?",
+     "start": 40.423,
+     "end": 41.198
+    },
+    {
+     "word": "Even",
+     "start": 41.373,
+     "end": 41.648
+    },
+    {
+     "word": "better.",
+     "start": 41.723,
+     "end": 42.398
+    },
+    {
+     "word": "We",
+     "start": 42.598,
+     "end": 42.698
+    },
+    {
+     "word": "build",
+     "start": 42.773,
+     "end": 43.048
+    },
+    {
+     "word": "together,",
+     "start": 43.098,
+     "end": 43.523
+    },
+    {
+     "word": "we",
+     "start": 43.598,
+     "end": 43.673
+    },
+    {
+     "word": "explore",
+     "start": 43.723,
+     "end": 44.148
+    },
+    {
+     "word": "together,",
+     "start": 44.198,
+     "end": 44.773
+    },
+    {
+     "word": "and",
+     "start": 44.998,
+     "end": 45.073
+    },
+    {
+     "word": "yes,",
+     "start": 45.148,
+     "end": 45.548
+    },
+    {
+     "word": "we",
+     "start": 45.708,
+     "end": 45.808
+    },
+    {
+     "word": "argue",
+     "start": 45.883,
+     "end": 46.258
+    },
+    {
+     "word": "about",
+     "start": 46.308,
+     "end": 46.508
+    },
+    {
+     "word": "who",
+     "start": 46.533,
+     "end": 46.633
+    },
+    {
+     "word": "blew",
+     "start": 46.708,
+     "end": 46.883
+    },
+    {
+     "word": "up",
+     "start": 46.908,
+     "end": 47.058
+    },
+    {
+     "word": "the",
+     "start": 47.083,
+     "end": 47.133
+    },
+    {
+     "word": "house.",
+     "start": 47.183,
+     "end": 47.958
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "So, if you've never tried it, give it a shot. And if you already play, tell me in the comments: what's the best thing you've ever built?",
+   "start": 48.106,
+   "end": 55.976,
+   "words": [
+    {
+     "word": "So,",
+     "start": 48.234,
+     "end": 48.484
+    },
+    {
+     "word": "if",
+     "start": 48.534,
+     "end": 48.634
+    },
+    {
+     "word": "you've",
+     "start": 48.683,
+     "end": 48.833
+    },
+    {
+     "word": "never",
+     "start": 48.884,
+     "end": 49.108
+    },
+    {
+     "word": "tried",
+     "start": 49.183,
+     "end": 49.558
+    },
+    {
+     "word": "it,",
+     "start": 49.608,
+     "end": 49.708
+    },
+    {
+     "word": "give",
+     "start": 49.784,
+     "end": 49.933
+    },
+    {
+     "word": "it",
+     "start": 49.958,
+     "end": 50.008
+    },
+    {
+     "word": "a",
+     "start": 50.034,
+     "end": 50.083
+    },
+    {
+     "word": "shot.",
+     "start": 50.183,
+     "end": 50.884
+    },
+    {
+     "word": "And",
+     "start": 51.263,
+     "end": 51.338
+    },
+    {
+     "word": "if",
+     "start": 51.363,
+     "end": 51.463
+    },
+    {
+     "word": "you",
+     "start": 51.513,
+     "end": 51.613
+    },
+    {
+     "word": "already",
+     "start": 51.688,
+     "end": 52.013
+    },
+    {
+     "word": "play,",
+     "start": 52.088,
+     "end": 52.463
+    },
+    {
+     "word": "tell",
+     "start": 52.643,
+     "end": 52.844
+    },
+    {
+     "word": "me",
+     "start": 52.868,
+     "end": 52.968
+    },
+    {
+     "word": "in",
+     "start": 52.994,
+     "end": 53.143
+    },
+    {
+     "word": "the",
+     "start": 53.218,
+     "end": 53.268
+    },
+    {
+     "word": "comments:",
+     "start": 53.268,
+     "end": 54.043
+    },
+    {
+     "word": "what's",
+     "start": 54.168,
+     "end": 54.393
+    },
+    {
+     "word": "the",
+     "start": 54.444,
+     "end": 54.518
+    },
+    {
+     "word": "best",
+     "start": 54.594,
+     "end": 54.844
+    },
+    {
+     "word": "thing",
+     "start": 54.893,
+     "end": 55.068
+    },
+    {
+     "word": "you've",
+     "start": 55.118,
+     "end": 55.268
+    },
+    {
+     "word": "ever",
+     "start": 55.318,
+     "end": 55.518
+    },
+    {
+     "word": "built?",
+     "start": 55.594,
+     "end": 56.268
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "See you in the next one!",
+   "start": 56.396,
+   "end": 57.785,
+   "words": [
+    {
+     "word": "See",
+     "start": 56.528,
+     "end": 56.678
+    },
+    {
+     "word": "you",
+     "start": 56.728,
+     "end": 56.878
+    },
+    {
+     "word": "in",
+     "start": 56.928,
+     "end": 57.078
+    },
+    {
+     "word": "the",
+     "start": 57.128,
+     "end": 57.178
+    },
+    {
+     "word": "next",
+     "start": 57.178,
+     "end": 57.428
+    },
+    {
+     "word": "one!",
+     "start": 57.478,
+     "end": 58.078
+    }
+   ]
+  }
+ ]
+}

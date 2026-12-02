@@ -1,0 +1,10 @@
+node_modules/
+out/
+# media stays local: the photos, the voice and the talking-head render are personal
+work/
+public/talking.mp4
+public/voiceover.wav
+public/photo.png
+public/music.wav
+public/sfx/
+gfpgan/
