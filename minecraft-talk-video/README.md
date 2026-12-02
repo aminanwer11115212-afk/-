@@ -49,6 +49,7 @@ scripts/render_face.sh <SadTalker> <venv-python3.10> <GFPGANv1.4.pth>   # -> pub
 python scripts/python/make_sounds.py public 59.3
 npm install
 npm run render        # out/minecraft-talk.mp4
+npm run master        # out/minecraft-talk-final.mp4: الصوت مرفوع إلى ‎-14 LUFS لمنصات الهاتف
 ```
 
 تعديلات SadTalker المطلوبة مع numpy الحديثة هي نفسها التي في `docker/modal-sadtalker/app.py` في الأداة،
