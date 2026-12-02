@@ -22,15 +22,18 @@ for i in 1 2 3 4; do
   (cd "$ST" && "$PY" inference.py --driven_audio "$OUT/$c.wav" --source_image "$SRC" --result_dir "$OUT/$c" \
     --still --preprocess full --size 256 --batch_size 8 --cpu --verbose) > "$OUT/$c.log" 2>&1
   run=$(ls -d "$OUT/$c"/*/ | head -1)
-  cp "$(ls "$run"/*.crop.json | head -1)" "$OUT/$c.crop.json"
-  cp "$(ls "$run"/temp_*.mp4 | head -1)" "$OUT/$c.crop.mp4.tmp" && mv "$OUT/$c.crop.mp4.tmp" "$OUT/$c.crop.mp4"
+  # the run dir keeps <image>##<audio>.mp4 (the 256px crop, with audio) and the paste box
+  crop=$(ls "$run"/*"##$c.mp4"); box=$(ls "$run"/*.crop.json)
+  cp "$box" "$OUT/$c.crop.json"
+  cp "$crop" "$OUT/$c.crop.mp4.tmp"
+  mv "$OUT/$c.crop.mp4.tmp" "$OUT/$c.crop.mp4"
   echo "$c rendered"
 done
 
 BOX=$(ls "$OUT"/c*.crop.json | head -1)
 for i in 1 2 3 4; do
   c=c$i
-  [ -f "$OUT/$c.enh.mp4" ] && continue
+  [ -s "$OUT/$c.enh.mp4" ] && [ "$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "$OUT/$c.enh.mp4")" -gt 0 ] && continue
   in=$OUT/$c.crop.mp4; [ -f "$in" ] || in=$OUT/$c.full.mp4
   info=$OUT/$c.crop.json; [ -f "$info" ] || info=$BOX
   "$PY" "$ROOT/scripts/python/enhance_paste.py" "$GFP" "$SRC" "$OUT/$c.enh.mp4" "$in" "$info" > "$OUT/$c.enh.log" 2>&1
